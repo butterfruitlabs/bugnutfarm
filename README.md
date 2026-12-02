@@ -32,6 +32,6 @@ Live at **[bugnutfarm.com](https://bugnutfarm.com)**, hosted on GitHub Pages.
 ## Details
 
 - Fonts are loaded from Google Fonts (Cormorant Garamond, EB Garamond, IM Fell English SC and Jost). The browser falls back to standard serif fonts if they can't load.
-- There are no scripts, tracking, cookies or external libraries.
+- Visitor stats come from [GoatCounter](https://bugnutfarm.goatcounter.com), a privacy-friendly counter that uses no cookies. Its one-line script is at the bottom of `index.html`. There are no other scripts or external libraries.
 - The layout works on phones, tablets and desktops.
 - Trade email forwarding for hello@bugnutfarm.com is set up through Namecheap, the domain registrar.
